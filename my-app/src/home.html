@@ -5,8 +5,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+        <style>
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
 
+            body {
+                font-family: system-ui, -apple-system, sans-serif;
+                background-color: #f4f6f8;
+                color: #1f2937;
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 12px;
+                padding: 24px;
+            }
 
+            h1 {
+                font-size: 1.75rem;
+                margin-bottom: 8px;
+            }
+
+            input {
+                width: 100%;
+                max-width: 300px;
+                padding: 10px 12px;
+                border: 1px solid #d1d5db;
+                border-radius: 6px;
+                font-size: 1rem;
+                background-color: #ffffff;
+            }
+
+            input:focus {
+                outline: none;
+                border-color: #2563eb;
+                box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+            }
+
+            button {
+                width: 100%;
+                max-width: 300px;
+                padding: 10px 16px;
+                background-color: #2563eb;
+                color: #ffffff;
+                border: none;
+                border-radius: 6px;
+                font-size: 1rem;
+                font-weight: 600;
+                cursor: pointer;
+                text-transform: capitalize;
+            }
+
+            button:hover {
+                background-color: #1d4ed8;
+            }
+        </style>
 </head>
 
 <body>
